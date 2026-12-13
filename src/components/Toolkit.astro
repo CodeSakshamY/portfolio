@@ -1,0 +1,24 @@
+---
+import Section from "./Section.astro";
+import { toolkit } from "../data/toolkit";
+---
+
+<Section
+  text="Toolkit"
+  href="toolkit"
+  intro="Tools are listed with the work they were used for. A longer inventory of languages and boards stays off this page until each one is tied to a build."
+>
+  <dl class="grid gap-6">
+    {
+      toolkit.map((tool) => (
+        <div class="border-t border-neutral/20 pt-5">
+          <dt class="font-serif text-2xl font-medium text-white">{tool.name}</dt>
+          <dd class="mt-2 text-base text-neutral">
+            {tool.usedFor}
+            <span class="mt-1 block text-white/80">{tool.project}</span>
+          </dd>
+        </div>
+      ))
+    }
+  </dl>
+</Section>

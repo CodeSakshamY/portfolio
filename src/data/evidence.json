@@ -1,0 +1,114 @@
+{
+  "items": [
+    {
+      "id": "xavier-ai-2026",
+      "title": "All India Rank 1, Xavier AI Vulnerability Challenge",
+      "description": "All India Rank 1 in the AI Vulnerability Challenge conducted by Xavier University, Cincinnati, issued October 2026. The organiser announced the same result as first prize for Hidden Prompt, the National AI Vulnerability Challenge 2026: Team Cipher Force, with Arjun Vijay Prakash, City Montessori School, Kanpur Road, mentor Unnati Saxena. The organiser reported 187 teams from 97 schools across 20 cities.",
+      "organisation": "Xavier University, Cincinnati",
+      "date": "October 2026",
+      "category": "National and international competitions",
+      "tags": ["Xavier", "AI security", "AIR 1"],
+      "files": [],
+      "published": true
+    },
+    {
+      "id": "ioqm-double-merit",
+      "title": "Regional and National Double Merit, IOQM",
+      "description": "Recognised as a Regional and National Double Merit Awardee in the Indian Olympiad Qualifier in Mathematics. Issued by the Mathematics Teachers’ Association (India), October 2026. No rank is listed on the honor.",
+      "organisation": "Mathematics Teachers’ Association (India)",
+      "date": "October 2026",
+      "category": "Mathematics and science competitions",
+      "tags": ["IOQM", "merit"],
+      "files": [],
+      "published": true
+    },
+    {
+      "id": "sciastra-iisc-2026",
+      "title": "All India Rank 37, SciAstra IISc Challenge",
+      "description": "All India Rank 37 in the SciAstra IISc Challenge, a science assessment. Issued by SciAstra, August 2026, associated with City Montessori School, Lucknow.",
+      "organisation": "SciAstra",
+      "date": "August 2026",
+      "category": "Mathematics and science competitions",
+      "tags": ["SciAstra", "IISc", "AIR 37"],
+      "files": [],
+      "published": true
+    },
+    {
+      "id": "insef-bronze",
+      "title": "Bronze Medal, INSEF",
+      "description": "LinkedIn lists a Bronze Medal at the INSEF National Fair, January 2026, for AlzGuardian, organised by the Science Society of India. The same entry records a special mention for the highest peer engagement, 114 likes. The published Regional Fair (Online) 2025–26 results list this project as Bronze, with Ananya Sharma and guide Shashwat Mishra, and do not show qualification for the national fair.",
+      "organisation": "INSEF, Science Society of India",
+      "date": "January 2026",
+      "category": "Awards and distinctions",
+      "tags": ["INSEF", "AlzGuardian", "bronze"],
+      "files": [],
+      "published": true
+    },
+    {
+      "id": "iit-madras-ds-ai",
+      "title": "IIT Madras Data Science and AI course",
+      "description": "Completed an 8-week Data Science and Artificial Intelligence course for high school students, with an aggregate score above 90%. Issued by IIT Madras, October 2025. This is a course completion, not a competition prize.",
+      "organisation": "Indian Institute of Technology Madras",
+      "date": "October 2025",
+      "category": "Other academic achievements",
+      "tags": ["IIT Madras", "data science"],
+      "files": [],
+      "published": true
+    },
+    {
+      "id": "xavier-cyber-2025",
+      "title": "Top 25, Xavier Cybersecurity Challenge",
+      "description": "Selected in the top 25 teams nationally at the Xavier Cybersecurity Challenge, a national cybersecurity simulation. Issued by Xavier University, Cincinnati, September 2025.",
+      "organisation": "Xavier University, Cincinnati",
+      "date": "September 2025",
+      "category": "National and international competitions",
+      "tags": ["Xavier", "cybersecurity", "top 25"],
+      "files": [],
+      "published": true
+    },
+    {
+      "id": "wro-air-14",
+      "title": "All India Rank 14, World Robot Olympiad",
+      "description": "All India Rank 14 at the World Robot Olympiad, August 2025, associated with City Montessori School, Lucknow. The profile headline also calls this an international finalist. The honor text describes it as a national-level robotics result.",
+      "organisation": "World Robot Olympiad",
+      "date": "August 2025",
+      "category": "Robotics and engineering competitions",
+      "tags": ["WRO", "AIR 14", "robotics"],
+      "files": [],
+      "published": true
+    },
+    {
+      "id": "steam-innovation-league-2025",
+      "title": "Senior Level Winner, STEAM Innovation League 2025",
+      "description": "Senior Level Winner at the STEAM Innovation League 2025 for RCO₂, a dual-stage air purification system for vehicle emissions, using chemical filtration and algae to reduce CO₂, SOx, and NOx. Issued by STEMROBO Technologies, August 2025. The attached note calls the same result the overall championship at the national round. The build used Arduino, MQ135, DHT22, HX710B, and a pressure-based automation loop.",
+      "organisation": "STEMROBO Technologies",
+      "date": "August 2025",
+      "category": "Robotics and engineering competitions",
+      "tags": ["STEAM", "RCO2", "SIL"],
+      "files": [],
+      "published": true
+    },
+    {
+      "id": "national-talent-mathematics",
+      "title": "National Talent Mathematics Contest",
+      "description": "I participated, and I sat a later round whose difficulty I compared with RMO. A rank, medal, or qualification is not on the LinkedIn honors list.",
+      "organisation": "",
+      "date": "",
+      "category": "Mathematics and science competitions",
+      "tags": ["mathematics", "awaiting evidence"],
+      "files": [],
+      "published": false
+    },
+    {
+      "id": "rmo",
+      "title": "RMO",
+      "description": "RMO-related participation has come up in application notes. It is not one of the eight honors on LinkedIn, and the stage and result are not confirmed.",
+      "organisation": "",
+      "date": "",
+      "category": "Mathematics and science competitions",
+      "tags": ["RMO", "awaiting evidence"],
+      "files": [],
+      "published": false
+    }
+  ]
+}

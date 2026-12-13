@@ -1,0 +1,46 @@
+---
+import Section from "./Section.astro";
+
+const email = "globalsaksham@gmail.com";
+const linkedin = "https://www.linkedin.com/in/saksham-yadav-090627302";
+const github = "https://github.com/CodeSakshamY";
+---
+
+<Section
+  text="Contact"
+  href="contact"
+  intro="Email is the direct way to reach me. LinkedIn and GitHub are the public profiles."
+>
+  <div class="grid gap-8">
+    <p>
+      <a
+        class="font-serif text-2xl font-medium break-all text-primary hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary sm:text-3xl"
+        href={`mailto:${email}`}>{email}</a
+      >
+    </p>
+    <ul class="flex flex-wrap gap-x-8 gap-y-3 text-white">
+      <li>
+        <a
+          class="inline-block min-h-11 py-2 hover:text-primary hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          href={`mailto:${email}`}>Email</a
+        >
+      </li>
+      <li>
+        <a
+          class="inline-block min-h-11 py-2 after:relative after:-bottom-1 after:content-[url(/external.svg)] hover:text-primary hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          href={linkedin}
+          target="_blank"
+          rel="noreferrer">LinkedIn</a
+        >
+      </li>
+      <li>
+        <a
+          class="inline-block min-h-11 py-2 after:relative after:-bottom-1 after:content-[url(/external.svg)] hover:text-primary hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          href={github}
+          target="_blank"
+          rel="noreferrer">GitHub</a
+        >
+      </li>
+    </ul>
+  </div>
+</Section>
