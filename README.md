@@ -1,24 +1,92 @@
-# Saksham Yadav — portfolio
+# NextJS Portfolio Template
 
-Workshop site adapted from [AstroZen](https://github.com/immois/astro-zen) by Moisés Machuca. Astro and Tailwind.
+A minimal, clean portfolio template built with Next.js. Perfect for developers who want a simple yet professional online presence without the complexity.
 
-## Commands
+## Features
+- 🚀 Fast and lightweight
+- 📱 Fully responsive
+- 🔍 SEO friendly
+- 🌙 Dark/Light mode
+- 🎨 Clean, minimal design
+- ⚡ Easy to customize
+- 🚦 Next.js App Router ready
+- 📊 Analytics-ready (add via `layout.js`)
 
-| Command | Action |
-| :------ | :----- |
-| `pnpm install` | Install dependencies |
-| `pnpm dev` | Local site at `localhost:4321`, including the certificate desk at `/studio` |
-| `pnpm build` | Build the static site into `./dist/` |
-| `pnpm preview` | Preview the production build |
+## Tech Stack
 
-## Certificates and photographs
+- Next.js 15
+- Tailwind CSS
+- JavaScript
+- DaisyUI
 
-The certificate desk runs on your computer. It writes files into `private/evidence/` and metadata into `src/data/evidence.json`.
+## Deploy
 
-An entry appears on the public Evidence page only when it is marked “Show on the public website.” The production build copies those published files into the site. Private files are left out of the website.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSachinbhujel%2FNextJS-Portfolio-Template)
 
-After a change, commit and push. Vercel rebuilds from GitHub, and that is what visitors see. The form on the deployed site cannot write back into the repository.
+## Customization
 
-This GitHub repository is public. Anything you commit, including an unpublished certificate, can be read from the repository even when the website hides it.
+Edit `src/data/data.js` to add your information:
 
-Build photographs can be added by placing an image in `public/builds/` and setting `image` on that build in `src/data/builds.ts`.
+```
+export const about = {
+  name: "Your Name",
+  role: "Your Role",
+  about: "Your bio and description...",
+  email: "your.email@example.com"
+};
+
+export const seo = {
+    title: "Minimal, clean Next.js portfolio template",
+    description: "Minimal, clean Next.js portfolio template for developers seeking a simple, professional online presence without extra complexity.",
+    keywords: "portfolio, web developer, Next.js, developer portfolio, minimal portfolio",
+}
+
+export const forms = {
+    formspreeUrl: "https://formspree.io/f/<url>",
+}
+
+export const skills = [
+  { name: "Html", icon: "/html.svg" },
+  { name: "React", icon: "/react.svg" }
+];
+
+export const socials = {
+  github: "https://github.com/yourusername",
+  twitter: "https://twitter.com/yourusername"
+};
+
+export const projects = {
+  pinProjects: [
+    {
+      title: "Project Name",
+      description: "Brief description of your project",
+      tags: ["React", "CSS", "JavaScript"],
+      link: "https://your-project.com"
+    }
+  ],
+  otherProjects: [
+    {
+      title: "Project Name",
+      description: "Brief description of your project",
+      tags: ["React", "CSS", "JavaScript"],
+      link: "https://your-project.com"
+    }
+  ]
+}
+
+export const experience = [
+    {
+        title: "Your Title",
+        description: "Your Descriptions",
+        date: "Date",
+    }
+];
+
+export const blogs = [
+    {
+        title: "Your Blog Title",
+        date: "Date",
+        link: "#",
+    }
+];
+```
