@@ -4,10 +4,9 @@ import { about } from "@/data/data";
 export default function Profile() {
     return (
         <>
-            {/* Replace this placeholder URL with the URL to your actual profile picture */}
             <img
-                src="https://placehold.co/400x400/png?text=Profile+Photo"
-                className="w-[70px] h-[70px] rounded-[50%] object-cover object-center"
+                src="/profile.jpg"
+                className="w-[70px] h-[70px] rounded-[50%] object-cover object-[center_38%]"
                 alt={`${about.name}'s profile`}
             />
             <div className="flex gap-[5px] items-center mt-1">
