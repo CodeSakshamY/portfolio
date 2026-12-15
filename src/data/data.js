@@ -162,7 +162,7 @@ export const achievements = [
     },
     {
         title: "Regional and National Double Merit, IOQM",
-        description: "October 2026. Mathematics Teachers' Association (India). No rank is listed on the honor."
+        description: "IOQM 2026–27 merit certificates from the Mathematics Teachers' Association (India), dated 11 November 2026. Each certificate recognises a place in the top 10% of students who participated, one at the regional level for Uttar Pradesh and one at the national level."
     },
     {
         title: "All India Rank 37, SciAstra IISc Challenge",
@@ -191,6 +191,27 @@ export const achievements = [
 ];
 
 export const certificates = [
+    {
+        title: "IOQM 2026–27 Regional Merit",
+        issuer: "Mathematics Teachers' Association (India)",
+        date: "11 Nov 2026",
+        url: "/certificates/ioqm-2026-regional-merit.pdf",
+        thumbnail: "/certificates/ioqm-2026-regional-merit.png"
+    },
+    {
+        title: "IOQM 2026–27 National Merit",
+        issuer: "Mathematics Teachers' Association (India)",
+        date: "11 Nov 2026",
+        url: "/certificates/ioqm-2026-national-merit.pdf",
+        thumbnail: "/certificates/ioqm-2026-national-merit.png"
+    },
+    {
+        title: "Hidden Prompt, First Prize",
+        issuer: "Xavier University",
+        date: "2026",
+        url: "/certificates/hidden-prompt-2026.pdf",
+        thumbnail: "/certificates/hidden-prompt-2026.png"
+    },
     {
         title: "STEAM Innovation League",
         issuer: "STEMROBO Technologies",
