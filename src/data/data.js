@@ -246,7 +246,7 @@ export const certificates = [
         title: "IISC YSC AIR 36",
         issuer: "IISC along with SciAstra",
         date: "Sep 2026",
-        thumbnail: "/certificates/YSC-certificate.jpg"
+        thumbnail: "/YSC-certificate.jpg"
     }
 ];
 
