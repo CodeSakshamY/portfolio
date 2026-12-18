@@ -241,6 +241,12 @@ export const certificates = [
         issuer: "IIT Madras",
         date: "Oct 2025",
         thumbnail: "/IIT-MADRAS.jpg"
+    },
+    {
+        title: "IISC YSC AIR 36",
+        issuer: "IISC along with SciAstra",
+        date: "Sep 2026",
+        thumbnail: "/certificates/YSC-certificate.jpg"
     }
 ];
 
